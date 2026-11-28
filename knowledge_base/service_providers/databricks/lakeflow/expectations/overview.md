@@ -1,0 +1,3 @@
+# Overview
+
+A practical note: expectations are a lightweight, in-pipeline enforcement mechanism, not a replacement for a full data quality framework if your organization needs one (profiling, anomaly detection, cross-table reconciliation). Think of expectations as the equivalent of assertions embedded in your ingestion code — cheap, immediate, and effective for row-level structural and business-rule validation — rather than a substitute for a dedicated data observability platform if your quality requirements go beyond that.

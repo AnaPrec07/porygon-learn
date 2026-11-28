@@ -1,0 +1,3 @@
+# Unity Catalog
+
+It is a single, account-level governance layer that sits above your workspaces rather than inside any one of them. A catalog, schema, or table registered in Unity Catalog is visible — subject to permissions — from every workspace attached to the same metastore, whether that workspace is running interactive notebooks, scheduled jobs, Lakeflow Declarative Pipelines, Mosaic AI model serving, or SQL warehouses for BI dashboards. 
